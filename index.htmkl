@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Website</title>
+</head>
+<body>
+    <h1>Welcome to My Website</h1>
+    <h2>My Name is Jigar</h2>
+    <p>This is my first website.</p>
+    <button>Click Me</button>
+</body>
+</html>
